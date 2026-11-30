@@ -4,15 +4,17 @@
   "channel": "stable",
   "enabled": true,
   "latest_version": "1.0.1",
-  "latest_build": 200,
+  "latest_build": 203,
   "minimum_supported_build": 148,
   "update_level": "normal",
-  "download_url": "https://github.com/myanmar001/miao-pos-releases/releases/download/v1.0.1%2B200/app-release.apk",
-  "sha256": "65834ef7280404e462fec9845463ff30c10d64ca844dc3b45e04ea7ab60c66f7",
-  "file_size": 36062657,
+  "download_url": "https://github.com/myanmar001/miao-pos-releases/releases/download/v1.0.1%2B203/app-release.apk",
+  "sha256": "ab5d428a5577c6392b798d36cd50269bcf9139a6d763395474efeed90a3dccb3",
+  "file_size": 36733521,
   "release_notes": [
-    "1.0.1+200",
-    "增加部分翻译，加大全部商品字号并改为白色。"
+    "1.0.1+203",
+    "优化局域网多设备订单协同、跨设备加菜、换桌及结账。",
+    "完善历史异常订单核查与处理机制。",
+    "改善断网营业及网络恢复后的同步可靠性。"
   ],
-  "published_at": "2026-11-19T00:37:47Z"
+  "published_at": "2026-11-30T09:47:14Z"
 }
